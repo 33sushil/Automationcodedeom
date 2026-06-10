@@ -11,9 +11,9 @@ public class FirstTestCase {
 		driver.get("https://opencart.com/");
 
 		if (driver.getPageSource().contains(driver.getTitle())) {
-			System.out.println("Test Case Passed");
+			System.out.println("Test Case Passed" + driver.getTitle());
 		} else {
-			System.out.println("Test Case Failed");
+			System.out.println("Test Case Failed" + driver.getTitle());
 		}
 			
 		driver.quit();
